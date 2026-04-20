@@ -1,6 +1,6 @@
 import os
 from gestion_ventas import ingresar_ventas
-from analis_ventas import analizar_ventas
+from analisi_de_ventas import analizar_ventas
 
 
 def limpiar_pantalla():
